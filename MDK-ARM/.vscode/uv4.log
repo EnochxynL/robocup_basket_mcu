@@ -1,0 +1,16 @@
+*** Using Compiler 'V5.06 update 5 (build 528)', folder: 'D:\Keil5\Core\ARM\ARMCC\Bin'
+Build target 'test_feedback'
+compiling tsk_config_and_callback.cpp...
+compiling crt_chassis.cpp...
+..\User\Chariot\crt_chassis.h(129): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\User\Chariot\crt_chassis.cpp(29): error:  #135: class "Class_DJI_Motor_C620"  has no member "PID_Torque"
+          Motor_Wheel[i].PID_Torque.Init(0.78f, 100.0f, 0.0f, 0.0f, 4000.0f, Motor_Wheel[i].Get_Output_Max());
+..\User\Chariot\crt_chassis.cpp(65): error:  #20: identifier "M_PI" is undefined
+      const float wheel_angle[4] = {M_PI/4, 3*M_PI/4, 5*M_PI/4, 7*M_PI/4}; // 四个轮子的角度
+..\User\Chariot\crt_chassis.cpp(88): warning:  #1-D: last line of file ends without a newline
+  }
+..\User\Chariot\crt_chassis.cpp: 2 warnings, 2 errors
+"test_feedback\test_feedback.axf" - 2 Error(s), 2 Warning(s).
+Target not created.
+Build Time Elapsed:  00:00:02
